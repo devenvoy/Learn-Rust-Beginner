@@ -1,4 +1,4 @@
-pub fn main() {
+fn main() {
     let num = 25;
     let result = add(num);
 

@@ -1,0 +1,6 @@
+# Disable incremental compilation for debug builds.
+# Incremental caching often causes more trouble than it's worth on small
+# learning projects (corrupted cache, spurious rebuild failures, huge
+# target/debug/incremental folder). Clean builds are fast enough here.
+[profile.dev]
+incremental = false

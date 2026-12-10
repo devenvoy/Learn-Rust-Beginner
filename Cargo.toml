@@ -4,4 +4,32 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-rand="0.10.5"
+rand = "0.10.5"
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
+
+[[bin]]
+name = "learn_ownership"
+path = "src/bin/learn_ownership.rs"
+
+[[bin]]
+name = "collection_demo"
+path = "src/demos/collection_demo.rs"
+
+[[bin]]
+name = "owner_demo"
+path = "src/demos/owner_demo.rs"
+
+[[bin]]
+name = "calc_area"
+path = "src/demos/calc_area.rs"
+
+[[bin]]
+name = "hashmap_demo"
+path = "src/demos/hashmap_demo.rs"
+
+[[bin]]
+name = "if_match_demo"
+path = "src/demos/if_match_demo.rs"

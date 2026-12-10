@@ -1,4 +1,4 @@
-pub fn main() {
+fn main() {
     // let mut vec: Vec<i32> = Vec::new();
     let mut vec: Vec<i32> = vec![10, 20, 30];
 

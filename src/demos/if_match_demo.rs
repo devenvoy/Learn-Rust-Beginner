@@ -1,4 +1,4 @@
-pub fn main() {
+fn main() {
     let penny = Coin::Penny;
 
     println!("The value of {:?} is {}", penny, penny.cent_value());

@@ -5,7 +5,7 @@ struct Rectangle {
     height: u32,
 }
 
-pub fn main() {
+fn main() {
     let rect = Rectangle {
         width: 30,
         height: 40,

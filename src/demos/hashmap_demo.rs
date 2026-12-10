@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-pub fn main(){
+fn main(){
     // not included in prelude need to import manually
     let mut scores = HashMap::new();
 
